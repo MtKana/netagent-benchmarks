@@ -1,0 +1,16 @@
+{
+  "total_collection_cycles": 200,
+  "anomaly_cycles": 120,
+  "normal_cycles": 80,
+  "total_detections": 4043,
+  "true_positives": 120,
+  "false_positives": 80,
+  "false_negatives": 0,
+  "precision": 0.6,
+  "recall": 1.0,
+  "f1_score": 0.75,
+  "avg_detection_time_ms": 48.726,
+  "total_metrics_processed": 449000,
+  "critical_detections": 1035,
+  "warning_detections": 2635
+}

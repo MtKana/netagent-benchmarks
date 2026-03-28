@@ -1,0 +1,47 @@
+{
+  "kddi_osaka": {
+    "gpu_model": "GB200 (NVL72)",
+    "gpu_count": 1024,
+    "baseline_mfu": 24.92,
+    "optimized_mfu": 27.18,
+    "improvement_pp": 2.26,
+    "gpu_equivalents_gained": 92.9,
+    "roi": 145.2
+  },
+  "softbank_tomakomai": {
+    "gpu_model": "B200",
+    "gpu_count": 4000,
+    "baseline_mfu": 5.49,
+    "optimized_mfu": 6.3,
+    "improvement_pp": 0.81,
+    "gpu_equivalents_gained": 588.9,
+    "roi": 736.1
+  },
+  "sakura_ishikari": {
+    "gpu_model": "B200",
+    "gpu_count": 1096,
+    "baseline_mfu": 9.37,
+    "optimized_mfu": 10.64,
+    "improvement_pp": 1.27,
+    "gpu_equivalents_gained": 148.5,
+    "roi": 185.6
+  },
+  "generic_h100_256": {
+    "gpu_model": "H100 SXM 80GB",
+    "gpu_count": 256,
+    "baseline_mfu": 39.2,
+    "optimized_mfu": 41.27,
+    "improvement_pp": 2.06,
+    "gpu_equivalents_gained": 13.5,
+    "roi": 10.1
+  },
+  "generic_a100_legacy": {
+    "gpu_model": "A100 SXM 80GB",
+    "gpu_count": 256,
+    "baseline_mfu": 45.11,
+    "optimized_mfu": 46.81,
+    "improvement_pp": 1.7,
+    "gpu_equivalents_gained": 9.6,
+    "roi": 3.6
+  }
+}
